@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="150" viewBox="0 0 860 150">
+<rect width="100%" height="100%" rx="12" fill="#050A07" stroke="#245C36"/>
+<text x="24" y="28" fill="#7CFF9B" font-family="monospace" font-size="14">devvv07@github:~$ contributions --year</text>
+<text x="24" y="58" fill="#8CA995" font-family="monospace" font-size="12">Run fetch_contributions.py to load your real contribution calendar.</text>
+</svg>

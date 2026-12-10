@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="460" viewBox="0 0 490 460">
+<rect width="100%" height="100%" rx="12" fill="#050A07" stroke="#7CFF9B" stroke-opacity=".55"/>
+<rect x="1" y="1" width="488" height="36" rx="11" fill="#102016"/>
+<text x="18" y="24" fill="#7CFF9B" font-family="monospace" font-size="14">root@devvv07:~# neofetch</text>
+<text x="18" y="68" fill="#7CFF9B" font-family="monospace" font-size="18" font-weight="bold">devvv07</text>
+<text x="18" y="91" fill="#8CA995" font-family="monospace" font-size="12">DATA SCIENCE // DEVELOPER PROFILE</text>
+<path d="M18 108 H472" stroke="#7CFF9B" stroke-opacity=".45"/>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.50s" dur=".45s" fill="freeze"/><text x="20" y="145" fill="#7CFF9B" font-family="monospace" font-size="13">USER</text><text x="125" y="145" fill="#8CA995" font-family="monospace" font-size="12">Dev Mohite</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.85s" dur=".45s" fill="freeze"/><text x="20" y="184" fill="#7CFF9B" font-family="monospace" font-size="13">EDUCATION</text><text x="125" y="184" fill="#8CA995" font-family="monospace" font-size="12">B.Sc. Data Science</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.20s" dur=".45s" fill="freeze"/><text x="20" y="223" fill="#7CFF9B" font-family="monospace" font-size="13">UNIVERSITY</text><text x="125" y="223" fill="#8CA995" font-family="monospace" font-size="12">Navrachana University</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.55s" dur=".45s" fill="freeze"/><text x="20" y="262" fill="#7CFF9B" font-family="monospace" font-size="13">BACKEND</text><text x="125" y="262" fill="#8CA995" font-family="monospace" font-size="12">Python | Flask | MySQL</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.90s" dur=".45s" fill="freeze"/><text x="20" y="301" fill="#7CFF9B" font-family="monospace" font-size="13">FRONTEND</text><text x="125" y="301" fill="#8CA995" font-family="monospace" font-size="12">HTML | CSS | JavaScript</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.25s" dur=".45s" fill="freeze"/><text x="20" y="340" fill="#7CFF9B" font-family="monospace" font-size="13">FOCUS</text><text x="125" y="340" fill="#8CA995" font-family="monospace" font-size="12">AI | Data Science | ML</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.60s" dur=".45s" fill="freeze"/><text x="20" y="379" fill="#7CFF9B" font-family="monospace" font-size="13">STATUS</text><text x="125" y="379" fill="#8CA995" font-family="monospace" font-size="12">Learning &amp; building...</text></g>
+<path d="M18 425 H472" stroke="#7CFF9B" stroke-opacity=".45"/>
+<text x="18" y="447" fill="#7CFF9B" font-family="monospace" font-size="11">[ ACCESS GRANTED ]  [ KEEP BUILDING ]</text>
+</svg>
