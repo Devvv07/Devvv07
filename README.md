@@ -1,4 +1,4 @@
-```html
+html
 <div align="center">
 
 <h3><code>devvv07@github:~$ ./contributions.sh</code></h3>
@@ -125,4 +125,4 @@ Commit and push the generated files to your GitHub repository.
 <sub>© 2026 Devvv07 | Keep Learning. Keep Building.</sub>
 
 </div>
-```
+
