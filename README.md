@@ -1,4 +1,4 @@
-
+```html
 <div align="center">
 
 <h3><code>devvv07@github:~$ ./contributions.sh</code></h3>
@@ -33,7 +33,16 @@
 - 🎓 B.Sc. Data Science Student at Navrachana University
 - 💻 Working with Python, Flask, MySQL, HTML, CSS and JavaScript
 - 🧠 Interested in Artificial Intelligence, Data Science and Machine Learning
-- 🚀 Learning, building and exploring new technologies through real-world projects
+- 🚀 Learning by building real-world projects
+- ⚡ Exploring new technologies and improving my problem-solving skills
+
+---
+
+### `devvv07@github:~$ ls projects/`
+
+- **Nuv Developer** — An educational platform built using Flask and MySQL.
+- **DermaScan AI** — An AI-based skin disease detection project.
+- **Navrachana Canteen System** — A desktop-based canteen ordering application.
 
 ---
 
@@ -41,31 +50,79 @@
 
 Want to customize this profile? Follow these steps:
 
-1. Add your portrait to `assets/source-photo.jpg`.
-2. Generate the ASCII portrait:
-   `python scripts/prep_photo.py assets/source-photo.jpg`
-3. Generate the ASCII SVG:
-   `python scripts/make_ascii_svg.py`
-4. Update your developer details in `scripts/make_info_card.py`.
-5. Generate your information card:
-   `python scripts/make_info_card.py`
-6. Fetch contribution data:
-   `python scripts/fetch_contributions.py`
-7. Generate the contribution heatmap:
-   `python scripts/render_heatmap_svg.py`
-8. Commit and push the generated SVG files to your repository.
+**1. Install the required dependencies**
+
+```bash
+python -m pip install -r scripts/requirements.txt
+```
+
+**2. Add your portrait**
+
+Place your photo inside the assets folder:
+
+`assets/source-photo.jpg`
+
+**3. Prepare your portrait**
+
+```bash
+python scripts/prep_photo.py assets/source-photo.jpg
+```
+
+**4. Generate the ASCII portrait**
+
+```bash
+python scripts/make_ascii_svg.py
+```
+
+This generates `avi-ascii.svg`.
+
+**5. Customize your information card**
+
+Edit your details in:
+
+`scripts/make_info_card.py`
+
+Then run:
+
+```bash
+python scripts/make_info_card.py
+```
+
+**6. Fetch GitHub contribution data**
+
+```bash
+python scripts/fetch_contributions.py
+```
+
+**7. Generate the contribution heatmap**
+
+```bash
+python scripts/render_heatmap_svg.py
+```
+
+**8. Upload the generated SVG files**
+
+Commit and push the generated files to your GitHub repository.
 
 ---
 
 ### `devvv07@github:~$ automation.log`
 
-- GitHub Actions can automatically refresh the contribution heatmap on its scheduled runs.
-- No personal access token is required for the public contribution data workflow.
+- GitHub Actions can automatically refresh the contribution heatmap through a scheduled workflow.
+- No personal access token is required by the public contribution data workflow.
 - If contribution fetching fails, check the GitHub Actions logs.
 - GitHub may change its public contribution page, which can occasionally affect data fetching.
+- Scheduled workflow execution depends on the configured cron schedule.
 
 ---
 
 <div align="center">
-  <sub><code>END OF FILE // BUILT WITH CURIOSITY AND CODE.</code></sub>
+
+<sub><code>END OF FILE // BUILT WITH CURIOSITY AND CODE.</code></sub>
+
+<br/>
+
+<sub>© 2026 Devvv07 | Keep Learning. Keep Building.</sub>
+
 </div>
+```
